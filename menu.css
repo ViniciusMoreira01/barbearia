@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 1px solid gold;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: gold;
+}
+
+header p {
+    opacity: 0.7;
+}
+
+
+.hero {
+    height: 70vh;
+    background: url('img1.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.7);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.overlay h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+
+.btn-whatsapp {
+    display: inline-block;
+    padding: 15px 30px;
+    background: gold;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+    box-shadow: 0 0 15px gold;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px gold;
+}
+
+
+.fotos {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.fotos h2 {
+    margin-bottom: 30px;
+    color: gold;
+}
+
+.galeria {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+
+.info {
+    padding: 40px;
+    text-align: center;
+    background: #111;
+}
+
+.info h2 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid gold;
+    font-size: 0.9rem;
+    opacity: 0.6;
+}
